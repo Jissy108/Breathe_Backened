@@ -7,7 +7,7 @@ public enum Role {
 
 
 
-//    An enum (enumeration) is a special Java type that defines a fixed, closed set of named constants—meaning a variable can only take one of those exact values, not arbitrary strings or random numbers.
+//    An enum (enumeration) is a special Java type that defines a fixed,  a variable can only take one of those exact values, not arbitrary strings or random numbers.
 //-> Type safety at compile time = If you write user.setRole(Role.ADMN) (typo), the compiler fails immediately instead of letting "ADMN" silently sneak into your database or JWT claims.
 //-> Autocomplete & refactoring = Your IDE lists USER and ADMIN directly, and renaming/searching usages across AuthService, SecurityConfig, and DTOs is safe.
 //-> Self-documenting contracts = Reading AuthProvider.GOOGLE is immediately clear compared to magic strings like "google" or magic numbers like 1.

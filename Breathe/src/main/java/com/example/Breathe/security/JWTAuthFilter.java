@@ -44,7 +44,8 @@ public class JWTAuthFilter extends OncePerRequestFilter {
 
 
 
-//SecurityContextHolder.getContext().getAuthentication() == null inside JwtAuthFilter is just a request-scoped guard (avoiding duplicate work or overwriting an already-set Authentication within the same filter chain).
+//SecurityContextHolder.getContext().getAuthentication() == null inside JwtAuthFilter is
+// just a request-scoped guard (avoiding duplicate work or overwriting an already-set Authentication within the same filter chain).
 
 
 //HTTP Request (Authorization: Bearer <token>)

@@ -32,6 +32,15 @@ public class User {
     void onCreate() { createdAt = LocalDateTime.now(); }
 
 
+// @PrePersist is a JPA lifecycle callback annotation.
+// Whwnever ne user be created and saved before inseting the data in db it gets called and
+//set value of time on inderting this data then gets saved without it u have to call it evertime
+//(user.setCreatedAt(LocalDateTime.now()); this does the job automatically
+//does not run when you update an existing row, so createdAt stays fixed forever for that use @PreUpdate on updating sets the new time value
 
 
+// @PostPersist: after the INSERT
+//@PostUpdate: after the UPDATE
+//@PreRemove / @PostRemove: around a DELETE
+//@PostLoad: after the entity is loaded from the DB
 }

@@ -9,7 +9,7 @@ import org.springframework.security.core.userdetails.UsernameNotFoundException;
 import org.springframework.stereotype.Service;
 
 @Service
-@RequiredArgsConstructor   //why thw heck is thi not working ebcause lombok plugin issue was their
+@RequiredArgsConstructor   //why thw heck is thi not working because lombok plugin issue was their
 
 public class CustomDetailservice implements UserDetailsService {
     private final userRepository userRepo;
